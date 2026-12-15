@@ -23,7 +23,9 @@ This portfolio shows how I collect, clean, analyze, and communicate data across 
 
 ## Excel
 
+[Preview the E-Commerce dashboard](https://chessam23-stack.github.io/assets/dashboardpng.png) or download a workbook below to explore it in Excel.
+
 | Project | What I built | Technical skills | Work samples |
 | --- | --- | --- | --- |
-| **E-Commerce Performance Dashboard** | Built an Excel dashboard to explore sales, profit, and shipping performance for a fictional business. | Excel, PivotTables, dashboard design | [Workbook](assets/e-commerce-performance-dashboard.xlsx) |
-| **Sales and Customer Analysis** | Summarized sales by month and product category and explored customer signup and revenue patterns. | Excel, PivotTables, charts, SUMIF | [Workbook](assets/Lesson8_HW_ChessaM.xlsx) |
+| **E-Commerce Performance Dashboard** | Built an Excel dashboard to explore sales, profit, and shipping performance for a fictional business. | Excel, PivotTables, PivotCharts, slicers, GETPIVOTDATA | [Download Excel workbook (.xlsx)](https://github.com/chessam23-stack/chessam23-stack.github.io/raw/refs/heads/main/assets/e-commerce-performance-dashboard.xlsx) |
+| **Sales and Customer Analysis** | Summarized sales by month and product category and explored customer signup and revenue patterns. | Excel, PivotTables, charts, SUMIF | [Download Excel workbook (.xlsx)](https://github.com/chessam23-stack/chessam23-stack.github.io/raw/refs/heads/main/assets/Lesson8_HW_ChessaM.xlsx) |
